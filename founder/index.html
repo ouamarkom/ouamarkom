@@ -29,7 +29,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:creator" content="@MoradAlsahybi" />
     <meta name="twitter:title" content="المؤسس | مراد نجيب الصهيبي | أوامركم" />
-    <meta name="twitter:description" content="تعرّفت إلى السؤال مبكرًا، وما زلت أكتشف الإجابة." />
+    <meta name="twitter:description" content="تعرّفت إلى السؤال مبكرًا، وما زلت أكتشف الإجابة. قصة باحث وبنّاء." />
     <meta name="twitter:image" content="https://ouamarkom.com/founder/morad.webp" />
     <meta name="theme-color" content="#040916" />
 
@@ -39,53 +39,119 @@
       {
         "@context": "https://schema.org",
         "@graph": [
-          {
-            "@type": "Person",
-            "@id": "https://ouamarkom.com/founder#person",
-            "name": "مراد نجيب الصهيبي",
-            "alternateName": "Morad Nagib Alsahybi",
-            "jobTitle": "المؤسس والرئيس التنفيذي",
-            "worksFor": { "@id": "https://ouamarkom.com/#organization" },
-            "url": "https://ouamarkom.com/founder",
-            "image": "https://ouamarkom.com/founder/morad.webp",
-            "sameAs": ["https://linkedin.com/in/morad-alsahybi"],
-            "knowsAbout": ["الوكالة الاقتصادية المحكومة بالذكاء الاصطناعي", "التنفيذ الاقتصادي للذكاء الاصطناعي", "CE-AI", "Smart Hand", "حوكمة الذكاء الاصطناعي", "الأدلة والتحقق"]
-          },
-          {
-            "@type": "ProfilePage",
-            "@id": "https://ouamarkom.com/founder#webpage",
-            "url": "https://ouamarkom.com/founder",
-            "name": "المؤسس | مراد نجيب الصهيبي | أوامركم",
-            "mainEntity": { "@id": "https://ouamarkom.com/founder#person" },
-            "isPartOf": { "@type": "WebSite", "name": "Ouamarkom", "url": "https://ouamarkom.com/" },
-            "inLanguage": "ar"
-          },
-          {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://ouamarkom.com/" },
-              { "@type": "ListItem", "position": 2, "name": "المؤسس", "item": "https://ouamarkom.com/founder" }
-            ]
-          }
+                {
+                        "@type": "Person",
+                        "@id": "https://ouamarkom.com/founder#person",
+                        "name": "مراد نجيب الصهيبي",
+                        "alternateName": "Morad Nagib Alsahybi",
+                        "jobTitle": "المؤسس والرئيس التنفيذي",
+                        "description": "مراد نجيب الصهيبي، المؤسس والرئيس التنفيذي لأوامركم™، شركة بحث وهندسة تقنية عميقة تركز على تطوير البنية التحتية للفعل الاقتصادي المحكوم. باحث وبنّاء يعمل ضمن الهندسة الاقتصادية للذكاء الاصطناعي، وصاحب إطار CE-AI™ البحثي المقترح قيد التطوير.",
+                        "worksFor": {
+                                "@id": "https://ouamarkom.com/#organization"
+                        },
+                        "url": "https://ouamarkom.com/founder",
+                        "image": "https://ouamarkom.com/founder/morad.webp",
+                        "sameAs": [
+                                "https://linkedin.com/in/morad-alsahybi"
+                        ],
+                        "knowsAbout": [
+                                "الفعل الاقتصادي المحكوم",
+                                "البنية التحتية للفعل الاقتصادي المحكوم (GEAI)",
+                                "الهندسة الاقتصادية للذكاء الاصطناعي",
+                                "CE-AI",
+                                "Smart Hand",
+                                "حوكمة الذكاء الاصطناعي",
+                                "الأدلة والتحقق"
+                        ]
+                },
+                {
+                        "@type": "ProfilePage",
+                        "@id": "https://ouamarkom.com/founder#webpage",
+                        "url": "https://ouamarkom.com/founder",
+                        "name": "المؤسس | مراد نجيب الصهيبي | أوامركم",
+                        "description": "مراد نجيب الصهيبي، المؤسس والرئيس التنفيذي لأوامركم™. رحلة باحث وبنّاء يتتبع سؤالًا ما زال مفتوحًا: ما الذي يجب أن يتحقق لكي يتحول الذكاء إلى فعل اقتصادي محكوم؟",
+                        "mainEntity": {
+                                "@id": "https://ouamarkom.com/founder#person"
+                        },
+                        "isPartOf": {
+                                "@type": "WebSite",
+                                "name": "Ouamarkom",
+                                "url": "https://ouamarkom.com/"
+                        },
+                        "breadcrumb": {
+                                "@id": "https://ouamarkom.com/founder#breadcrumb"
+                        },
+                        "inLanguage": "ar"
+                },
+                {
+                        "@type": "Organization",
+                        "@id": "https://ouamarkom.com/#organization",
+                        "name": "Ouamarkom",
+                        "alternateName": [
+                                "Ouamarkom AI",
+                                "أوامركم"
+                        ],
+                        "url": "https://ouamarkom.com/",
+                        "logo": "https://ouamarkom.com/logo.webp",
+                        "founder": {
+                                "@id": "https://ouamarkom.com/founder#person"
+                        },
+                        "description": "أوامركم شركة متخصصة في البحث والتطوير والهندسة التقنية العميقة، تركز على تطوير البنية التحتية للفعل الاقتصادي المحكوم.",
+                        "sameAs": [
+                                "https://x.com/ouamarkom",
+                                "https://facebook.com/ouamarkom",
+                                "https://instagram.com/ouamarkom",
+                                "https://linkedin.com/company/ouamarkom",
+                                "https://wa.me/966578061018"
+                        ],
+                        "contactPoint": {
+                                "@type": "ContactPoint",
+                                "telephone": "+966578061018",
+                                "contactType": "general inquiries",
+                                "email": "contact@ouamarkom.com",
+                                "availableLanguage": [
+                                        "Arabic",
+                                        "English"
+                                ]
+                        }
+                },
+                {
+                        "@type": "BreadcrumbList",
+                        "@id": "https://ouamarkom.com/founder#breadcrumb",
+                        "itemListElement": [
+                                {
+                                        "@type": "ListItem",
+                                        "position": 1,
+                                        "name": "الرئيسية",
+                                        "item": "https://ouamarkom.com/"
+                                },
+                                {
+                                        "@type": "ListItem",
+                                        "position": 2,
+                                        "name": "المؤسس",
+                                        "item": "https://ouamarkom.com/founder"
+                                }
+                        ]
+                }
         ]
-      }
+}
     </script>
   </head>
-  <body>
+<body>
     <header class="site-header container">
       <a class="site-brand" href="/" aria-label="أوامركم الرئيسية">
         <img src="/logo.webp" alt="أوامركم | Ouamarkom" />
       </a>
+
       <nav class="site-nav" aria-label="التنقل الرئيسي">
         <a href="/about">عن أوامركم</a>
         <a href="/vision">الرؤية</a>
         <a href="/framework">الإطار</a>
         <a href="/research">الأبحاث</a>
-        <a href="/canonical-reference">المرجع</a>
-        <a href="/evolution">التطور</a>
         <a href="/blog">المدونة</a>
         <a href="mailto:contact@ouamarkom.com">تواصل</a>
       </nav>
+
       <div class="header-actions">
         <div class="lang-switcher" aria-label="تغيير اللغة">
           <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -97,6 +163,7 @@
           <span class="lang-divider"></span>
           <a href="/en/founder/" class="lang-btn" hreflang="en" lang="en">EN</a>
         </div>
+
         <button class="hamburger" id="hamburgerBtn" aria-label="فتح القائمة" aria-controls="menuOverlay" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -113,16 +180,14 @@
         <li><a href="/about">عن أوامركم</a></li>
         <li><a href="/vision">الرؤية والرسالة</a></li>
         <li><a href="/founder" aria-current="page">المؤسس</a></li>
-        <li><a href="/evolution">رحلة التطور</a></li>
         <li><a href="/blog">المدونة</a></li>
 
-        <li class="menu-group-title">الإطار والمعرفة</li>
-        <li><a href="/framework">إطار CE-AI™</a></li>
-        <li><a href="/canonical-reference">المرجع الرسمي</a></li>
-        <li><a href="/glossary">قاموس المصطلحات</a></li>
-
-        <li class="menu-group-title">البحث العلمي</li>
+        <li class="menu-group-title">البحث والمعرفة</li>
         <li><a href="/research">مركز الأبحاث</a></li>
+        <li><a href="/framework">إطار CE-AI™</a></li>
+        <li><a href="/evolution">رحلة التطور</a></li>
+        <li><a href="/canonical-reference">المرجع المعرفي</a></li>
+        <li><a href="/glossary">قاموس المصطلحات</a></li>
         <li><a href="/whitepaper">الورقة البيضاء</a></li>
 
         <li class="menu-group-title">تواصل</li>
@@ -132,285 +197,174 @@
 
     <main class="container">
 
-      <!-- HERO -->
+      <!-- Hero -->
       <section class="hero founder-hero reveal">
         <img class="founder-photo" src="/founder/morad.webp" alt="مراد نجيب الصهيبي - المؤسس والرئيس التنفيذي، أوامركم" />
         <h1 class="founder-name">
-         مراد نجيب الصهيبي
+          مراد نجيب الصهيبي
         </h1>
-        <p class="founder-role">المؤسس والرئيس التنفيذي - أوامركم</p>
+        <p class="founder-role">المؤسس والرئيس التنفيذي | أوامركم</p>
         <p class="hero-quote">«تعرّفت إلى السؤال مبكرًا، وما زلت أكتشف الإجابة.»</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="/research">استكشف الأبحاث</a>
-          <a class="btn btn-secondary-outline" href="/framework/evolution">أرشيف التطور</a>
+          <a class="btn btn-secondary-outline" href="/evolution">سجل التطور</a>
         </div>
       </section>
 
-      <!-- 1. البناء -->
-      <section class="section-shell reveal" id="building">
+      <!-- 1. The Beginning -->
+      <section class="section-shell reveal" id="beginning">
         <div class="section-header">
-          <p class="section-pill">البناء</p>
-          <h2>لم تبدأ الرحلة بهدف تأسيس شركة</h2>
-          <p class="highlight-text">بدأت الرحلة بالبناء.</p>
-          <p>
-            وكان شغفي الأول هو بناء الأشياء: البرمجيات، والواجهات، والأنظمة، والأتمتة، والمنصات الرقمية،
-            ثم بدأت أستكشف الواجهات الناشئة بين الذكاء الاصطناعي والأنظمة الواقعية.
-          </p>
-          <p class="highlight-text">
-            وكان السؤال الذي قادني منذ البداية بسيطًا: «كيف نبني أنظمة تعمل فعلًا؟»
-          </p>
-          <p>
-            ومع الوقت أصبح واضحًا أن الذكاء الاصطناعي لا يعمل في فراغ. فهو يعيش داخل منظومة أوسع
-            من البرمجيات والأدوات والبيانات والواجهات والعمليات والأنظمة المؤسسية.
-          </p>
+          <p class="section-pill">البدايات</p>
+          <h2>بدأت الرحلة بالبناء</h2>
+          <p>وكان شغفي الأول هو بناء الأشياء: البرمجيات، والواجهات، والأنظمة، والأتمتة، والمنصات الرقمية، ثم بدأت أستكشف الواجهات الناشئة بين الذكاء الاصطناعي والأنظمة الواقعية.</p>
+          <p class="highlight-text">وكان السؤال الذي قادني منذ البداية بسيطًا: «كيف نبني أنظمة تعمل فعلًا؟»</p>
+          <p>ومع الوقت أصبح واضحًا أن الذكاء الاصطناعي لا يعمل في فراغ. فهو يعيش داخل منظومة أوسع من البرمجيات والأدوات والبيانات والواجهات والعمليات والأنظمة المؤسسية.</p>
           <p class="highlight-text">النموذج جزء من النظام.</p>
         </div>
       </section>
 
-      <!-- 2. التحول -->
-      <section class="section-shell reveal" id="transformation">
-        <div class="section-header">
-          <p class="section-pill">التحول</p>
-          <h2>من إنتاج المعلومات إلى القدرة على الفعل</h2>
-          <p>
-            كان الذكاء الاصطناعي في البداية ينتج المعلومات والتوصيات والمحتوى.
-            ثم بدأ يدخل في استخدام الأدوات، والتفاعل مع الأنظمة، واتخاذ القرارات،
-            وتنفيذ أفعال ذات عواقب اقتصادية.
-          </p>
-          <p>ومع ازدياد قدرة الذكاء الاصطناعي، تغيّر السؤال. بدأت أتساءل:</p>
-        </div>
-        <div class="quote-box">
-          <p class="quote-line">
-            «ماذا يحدث عندما ينتقل الذكاء من إنتاج المعلومات إلى القدرة على الفعل؟»
-          </p>
-        </div>
-        <div class="section-card mt-5">
-          <span class="eyebrow-label">تعريف</span>
-          <h3>ما المقصود بالوكالة الاقتصادية؟</h3>
-          <p>
-            <strong>الوكالة الاقتصادية:</strong> قدرة نظام ذكي على تحويل هدف اقتصادي محدد إلى قرارات
-            وأفعال ذات أثر اقتصادي، ضمن نطاق واضح من السلطة المفوَّضة.
-          </p>
-        </div>
-      </section>
-
-      <!-- 3. السؤال -->
+      <!-- 2. The Question -->
       <section class="section-shell reveal" id="question">
         <div class="section-header">
           <p class="section-pill">السؤال</p>
-          <h2>متى تتحول اللغة إلى نية قابلة للتنفيذ؟</h2>
-          <p>
-            من هذا التساؤل المباشر بدأ مسار بحثي طويل، لم تكن محطاته تسميات متتابعة فحسب،
-            بل ظهرت كل مرحلة لأن السؤال السابق لم يعد كافيًا للإجابة عن السؤال الذي بدأ يليه.
-          </p>
+          <h2>السؤال الذي غيّر المسار</h2>
+          <p>كان الذكاء الاصطناعي في البداية ينتج المعلومات والتوصيات والمحتوى. ثم بدأ يدخل في استخدام الأدوات، والتفاعل مع الأنظمة، واتخاذ القرارات، وتنفيذ أفعال ذات عواقب اقتصادية. ومع ازدياد قدرته، تغيّر السؤال. بدأت أتساءل:</p>
         </div>
+        <div class="quote-box">
+          <p class="quote-line">«ماذا يحدث عندما ينتقل الذكاء من إنتاج المعلومات إلى القدرة على الفعل؟»</p>
+        </div>
+        <p class="mt-5">ثم تحوّل هذا التساؤل إلى أول أسئلة هذه الرحلة:</p>
+        <div class="quote-box mt-3">
+          <p class="quote-line">«متى تتحول اللغة إلى نية قابلة للتنفيذ؟»</p>
+        </div>
+        <p class="mt-5">ومن هنا بدأ مسار بحثي طويل، ظهرت كل مرحلة فيه لأن السؤال السابق لم يعد كافيًا للإجابة عن السؤال الذي يليه.</p>
       </section>
 
-      <!-- 4. تطور البحث -->
+      <!-- 3. Evolution of Research -->
       <section class="section-shell reveal" id="trajectory">
         <div class="section-header">
           <p class="section-pill">تطور البحث</p>
           <h2>كيف تطور السؤال البحثي</h2>
+          <p>لم يبدأ هذا البحث من CE-AI™، بل تطور عبر سلسلة من الأسئلة والفرضيات والتجارب:</p>
         </div>
         <div class="section-card highlight-box text-center">
-          <p class="flow-sequence compact">
-            هندسة الأوامر ← اقتصاد الأوامر ← الأمر ← CE-AI ← تنفيذ الذكاء الاصطناعي ← الوكالة الاقتصادية ← الوكالة الاقتصادية المحكومة ← الحلقة الاقتصادية المغلقة ← المعمارية التكيفية
-          </p>
+          <p class="flow-sequence compact" dir="ltr">Prompt Engineering → Prompt Economy → Command → CE-AI → AI Execution → AI Agency → Economic Agency → Governed Economic Action → Infrastructure Question</p>
         </div>
-        <div class="section-card mt-5">
-          <ul class="bullet-list">
-            <li>ماذا يحدث عندما تدخل النية القابلة للتنفيذ إلى النظام الاقتصادي؟</li>
-            <li>من يمتلك سلطة التنفيذ؟</li>
-            <li>كيف تُحدد هذه السلطة وتُقيد وتُفرض؟</li>
-            <li>كيف يمكن تقديم دليل على ما تم تنفيذه؟</li>
-            <li>كيف يمكن التحقق من النتائج الاقتصادية؟</li>
-            <li>وإذا تعلم النظام من النتائج، فكيف يمكنه التكيف دون أن يوسع سلطته تلقائيًا؟</li>
-          </ul>
+        <p class="mt-5">نحتفظ بهذا السجل لأنه يبيّن كيف تطور التفكير، وبه نحفظ العمل لا الافتراضات.</p>
+        <div class="btn-group mt-5">
+          <a class="btn btn-secondary-outline" href="/evolution">استكشف سجل التطور</a>
         </div>
-        <p class="mt-5">
-          تدريجيًا قادت هذه الأسئلة إلى <strong>CE-AI - Command Economy of AI</strong>،
-          ليس باعتباره إجابة مسبقة أو فئة اقتصادية محسومة، بل باعتباره إطارًا بحثيًا لفهم كيف
-          يصبح الذكاء المتزايد القدرة ذا أثر اقتصادي من خلال التنفيذ المحكوم.
-        </p>
       </section>
 
-      <!-- 5. السلطة والحوكمة -->
-      <section class="section-shell reveal" id="governance">
+      <!-- 4. Principles -->
+      <section class="section-shell reveal" id="principles">
         <div class="section-header">
-          <p class="section-pill">السلطة والحوكمة</p>
-          <h2>القدرة ليست سلطة</h2>
+          <p class="section-pill">مبادئي</p>
+          <h2>المبادئ التي حكمت هذا المسار</h2>
         </div>
         <div class="quote-box">
           <p class="quote-line">«القدرة ≠ السلطة»</p>
-          <p class="conclusion-line">
-            قد يكون النظام قادرًا تقنيًا على تنفيذ فعل ما، دون أن يكون مخولًا بتنفيذه.
-          </p>
+          <p class="conclusion-line">قد يكون النظام قادرًا تقنيًا على تنفيذ فعل ما، دون أن يكون مخولًا بتنفيذه.</p>
         </div>
-        <p class="mt-4">
-          ومن هنا تجاوز البحث حدود الذكاء والتنفيذ إلى أسئلة الحوكمة، والأدلة، والتحقق، والبنية التحتية.
-        </p>
-        <div class="section-grid two-col mt-4">
-          <div class="section-card">
-            <h4>السلطة ليست ملكية</h4>
-            <p>التفويض لا يجعل النظام مالكًا للأصول أو الأموال.</p>
-          </div>
-          <div class="section-card">
-            <h4>الوكالة التشغيلية ليست وكالة قانونية</h4>
-            <p>المشاركة في التنفيذ لا تصنع كيانًا قانونيًا مستقلًا.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- 6. الحلقة الاقتصادية -->
-      <section class="section-shell reveal" id="loop">
-        <div class="section-header">
-          <p class="section-pill">الحلقة الاقتصادية</p>
-          <h2>الحلقة البحثية المغلقة</h2>
-          <p>مع تعمق الحوكمة، أخذت الحلقة البحثية شكلًا أكثر وضوحًا وانضباطًا:</p>
-        </div>
-        <div class="section-card highlight-box text-center">
-          <p class="flow-sequence compact">
-            النية ← القرار ← السلطة ← التنفيذ ← الدليل ← النتيجة ← التحقق ← التعلم ← التنفيذ التالي
-          </p>
-        </div>
-      </section>
-
-      <!-- 7. الأدلة والمعمارية -->
-      <section class="section-shell reveal" id="architecture">
-        <div class="section-header">
-          <p class="section-pill">الأدلة والمعمارية</p>
-          <h2>المعمارية تكسب حقها من الأدلة</h2>
-          <p>
-            هذا المسار غيّر طريقة نظري إلى المعمارية. لم أبدأ بمعمارية محددة مسبقًا ثم أحاول
-            بناء الأدلة حولها. أردت أن تحدد الأدلة ما إذا كانت هناك حاجة إلى معمارية أصلًا،
-            وما الذي يجب أن تتضمنه إذا ثبتت الحاجة إليها.
-          </p>
-        </div>
-        <div class="section-grid two-col mt-4">
+        <p class="mt-4">ومن هنا تجاوز البحث حدود الذكاء والتنفيذ إلى أسئلة الحوكمة، والأدلة، والتحقق، والبنية التحتية.</p>
+        <div class="section-grid three-col mt-4">
           <div class="section-card highlight-box">
-            <h4>استحقاق المعمارية</h4>
-            <p>«البحث يكسب حقه في أن يتحول إلى معمارية عندما تفرضها الأدلة.»</p>
+            <h4>الأدلة قبل المعمارية</h4>
+            <p>تحدد الأدلة ما إذا كانت هناك حاجة إلى معمارية أصلًا، وما الذي يجب أن تتضمنه إذا ثبتت الحاجة إليها.</p>
           </div>
           <div class="section-card highlight-box">
-            <h4>الانحياز للواقع</h4>
-            <p>«الوفاء للأدلة أكبر من الوفاء للمعمارية.»</p>
+            <h4>التخلي عن فرضية نتيجة بحثية</h4>
+            <p>إذا تبيّن أن الأنظمة والبروتوكولات القائمة تلبّي المتطلب دون المكوّن الذي اقترحناه، فإن قرار عدم بنائه معرفة مكتسبة: عدم يقين أُزيل.</p>
+          </div>
+          <div class="section-card">
+            <h4>لا طبقة بلا مبرر مستقل</h4>
+            <p>يُحدَّد أولًا ما المشكلة التي يحلّها كل مكوّن، ثم تُقاس قيمته مقارنةً بالبدائل.</p>
           </div>
         </div>
-      </section>
-
-      <!-- 8. Smart Hand -->
-      <section class="section-shell reveal" id="instrument">
-        <div class="section-header">
-          <p class="section-pill">نظام بحثي تجريبي | Smart Hand™</p>
-          <h2>اختبار الفرضيات في الواقع</h2>
-          <p>
-            ومن هذه الفلسفة ظهر <strong>Smart Hand™</strong> بوصفه نظامًا بحثيًا تجريبيًا
-            لاختبار هذه الأسئلة في الواقع، وليس إعلانًا مسبقًا عن منتج نهائي أو معمارية نهائية.
-          </p>
+        <div class="section-card text-center mt-5">
+          <p class="highlight-text">نلاحظ مبكرًا، ونسأل بعمق، ونجرب بصدق، ونبني فقط ما تكسبه الأدلة.</p>
+        </div>
+        <p class="mt-5">وهي رحلة تتطور عبر المسار:</p>
+        <div class="section-card highlight-box text-center mt-3">
+          <p class="flow-sequence compact">الملاحظة ← السؤال ← البحث ← التجربة ← الدليل ← ما قد تفرضه المشكلة من معمارية</p>
         </div>
       </section>
 
-      <!-- 9. أوامركم -->
-      <section class="section-shell reveal" id="ouamarkom">
+      <!-- 5. Research Path -->
+      <section class="section-shell reveal" id="research-path">
         <div class="section-header">
-          <p class="section-pill">أوامركم</p>
-          <h2>حيث يلتقي البحث بالهندسة</h2>
-          <p>اليوم، تعمل أوامركم عند تقاطع أربعة محاور رئيسية:</p>
+          <p class="section-pill">المسار البحثي</p>
+          <h2>الأسئلة التي يقوم عليها البحث</h2>
+          <p>يقوم البحث اليوم على ستة أسئلة:</p>
         </div>
-        <div class="section-card highlight-box text-center">
-          <p class="flow-sequence" dir="ltr">
-            AI Research × Economic Execution × Governance × Infrastructure
-          </p>
+        <div class="section-card">
+          <ul class="bullet-list">
+            <li>من يملك سلطة تنفيذ الفعل الاقتصادي، وكيف تُفوَّض ضمن سياسة وتبقى مساءلة أمام البشر؟</li>
+            <li>كيف تُحدَّد حدود هذه السلطة وتُفرض أثناء التنفيذ؟</li>
+            <li>كيف يُنفَّذ الفعل عبر الأنظمة، وكيف يُوثَّق ما حدث بما يمكن فحصه؟</li>
+            <li>كيف نفصل نجاح التنفيذ عن تحقق النتيجة الاقتصادية؟</li>
+            <li>ماذا يتغير حين يمتد الفعل الاقتصادي عبر أكثر من نظام أو وكيل أو مؤسسة؟</li>
+            <li>متى يكون وجود بنية تحتية مستقلة ضرورياً، ومتى تكفي الأنظمة والبروتوكولات القائمة؟</li>
+          </ul>
+        </div>
+        <p class="mt-5">واليوم ننظم هذه الأسئلة ضمن <strong>CE-AI™ (Command Economy of AI)</strong>، وهو إطار بحثي تأسيسي مقترح قيد التطوير، وليس إجابة مسبقة أو فئة اقتصادية محسومة.</p>
+        <div class="btn-group mt-5">
+          <a class="btn btn-secondary-outline" href="/framework">اقرأ إطار CE-AI™</a>
         </div>
       </section>
 
-      <!-- 10. السؤال اليوم -->
-      <section class="section-shell reveal" id="current-question">
+      <!-- 6. Today -->
+      <section class="section-shell reveal" id="today">
         <div class="section-header">
-          <p class="section-pill">السؤال اليوم</p>
-          <h2>ما زلت أكتشف الإجابة</h2>
+          <p class="section-pill">أوامركم اليوم</p>
+          <h2>أوامركم اليوم والسؤال القادم</h2>
+          <p>أوامركم™ شركة بحث وهندسة تقنية عميقة تركز على تطوير البنية التحتية للفعل الاقتصادي المحكوم، ضمن الاتجاه البحثي الأوسع للهندسة الاقتصادية للذكاء الاصطناعي. مجالنا الهندسي المستهدف هو البنية التحتية للفعل الاقتصادي المحكوم (<bdi dir="ltr">GEAI</bdi>)، وSmart Hand™ هي المنصة الهندسية والتطبيقية التي نطوّرها لتجسيده.</p>
           <p>السؤال المركزي الذي يتطوّر حوله العمل اليوم:</p>
         </div>
         <div class="quote-box">
-          <p class="quote-line">
-            «ما الذي يجب أن يتحقق لكي يتحول الذكاء إلى فعل اقتصادي محكوم؟»
-          </p>
+          <p class="quote-line">«ما الذي يجب أن يتحقق لكي يتحول الذكاء إلى فعل اقتصادي محكوم؟»</p>
+        </div>
+        <div class="section-card mt-5">
+          <span class="eyebrow-label">موقف علني</span>
+          <p>في يوليو 2026 وقّعتُ بيان «We Must Act Now: A Statement on AI’s Transformation of the Economy»، وهو بيان عام يدعو إلى دراسة الأثر الاقتصادي للتقدم السريع في قدرات الذكاء الاصطناعي، والتحضّر لما يرافقه من تحديات وفرص، وتطوير الحوافز والضمانات والمؤسسات اللازمة لتوجيه هذه التحولات.</p>
+          <a class="btn btn-secondary-outline mt-3" href="https://www.wemustactnow.ai/" target="_blank" rel="noopener noreferrer">اطلع على البيان</a>
+        </div>
+        <div class="btn-group mt-5">
+          <a class="btn btn-secondary-outline" href="/about">عن أوامركم</a>
+          <a class="btn btn-secondary-outline" href="/vision">الرؤية والرسالة</a>
         </div>
       </section>
 
-      <!-- 11. مبدأ المؤسس -->
-      <section class="section-shell reveal" id="principle">
-        <div class="section-header">
-          <p class="section-pill">مبدأ المؤسس</p>
-          <h2>أن نلاحظ مبكرًا، ونسأل بعمق، ونجرب بصدق</h2>
-          <p>
-            لا أدعي امتلاك الإجابة النهائية. فالغاية من العمل هي اكتشاف ما تدعمه الأدلة.
-            وهذا يعني:
-          </p>
-        </div>
-        <div class="section-card text-center">
-          <p class="highlight-text">
-            نلاحظ مبكرًا، ونسأل بعمق، ونجرب بصدق، ونبني فقط ما تكسبه الأدلة.
-          </p>
-        </div>
-        <p class="mt-5">
-          إنها رحلة لا تبدأ من الفكرة وتنتهي باليقين، بل رحلة تتطور عبر المسار:
-        </p>
-        <div class="section-card highlight-box text-center mt-3">
-          <p class="flow-sequence compact">
-            الملاحظة ← السؤال ← البحث ← التجربة ← الدليل ← ما قد تفرضه المشكلة من معمارية
-          </p>
-        </div>
-      </section>
-
-      <!-- 12. الخاتمة والدعوة -->
+      <!-- 7. Invitation -->
       <section class="section-shell reveal cta-banner" id="invitation">
         <div class="cta-inner">
           <p class="section-pill">رحلة بحث مفتوحة</p>
+          <h2>ما نؤمن به قابل للتغيير. أما انضباط اختباره فثابت.</h2>
+          <p class="text-muted mb-4">ندعو الباحثين والمهندسين والمؤسسات والمستثمرين إلى تحدي الافتراضات، واختبار الفرضيات، وإعادة إنتاج التجارب، والمساهمة بالأدلة.</p>
 
-          <h2>«قد لا يسير العالم وفق هذه الخريطة، لكن بحثنا سار عبرها.»</h2>
 
-          <p class="text-muted mb-4">
-            ندعو الباحثين والمهندسين والمؤسسات والمستثمرين إلى تحدي الافتراضات، واختبار الفرضيات، وإعادة إنتاج التجارب، والمساهمة بالأدلة.
-          </p>
-
-          <div class="signature-block text-center">
-            <p class="founder-name" style="font-size:1.25rem; font-weight:700;">مراد نجيب الصهيبي</p>
-            <p class="founder-role">المؤسس والرئيس التنفيذي - أوامركم</p>
-          </div>
 
           <div class="btn-group mt-5">
-            <a class="btn btn-primary" href="/research">استكشف الأبحاث</a>
-            <a
-              class="btn btn-secondary-outline"
-              href="https://linkedin.com/in/morad-alsahybi"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              تواصل عبر لينكد إن
-            </a>
-            <a class="btn btn-secondary-outline" href="mailto:contact@ouamarkom.com">
-              تواصل مع أوامركم
-            </a>
+            <a class="btn btn-primary" href="https://linkedin.com/in/morad-alsahybi" target="_blank" rel="noopener noreferrer">تواصل عبر لينكد إن</a>
+            <a class="btn btn-secondary-outline" href="mailto:contact@ouamarkom.com">تواصل مع أوامركم</a>
           </div>
         </div>
       </section>
 
     </main>
 
-    <!-- FOOTER -->
+    <!-- Footer -->
     <footer>
       <div class="container footer-shell">
-
         <div class="footer-card">
-          <h2>أوامركم | Ouamarkom</h2>
-          <p>شركة أبحاث وهندسة تستكشف البنية التحتية اللازمة للوكالة الاقتصادية المحكومة بالذكاء الاصطناعي.</p>
+          <h2>أوامركم | Ouamarkom™</h2>
+          <p>
+            شركة بحث وهندسة تقنية عميقة تركز على تطوير البنية التحتية للفعل الاقتصادي المحكوم.
+          </p>
           <blockquote class="footer-motto">
-            «نحافظ على العمل.<br />
-            نعيد تصنيف الادعاءات.<br />
-            نختبر الفرضيات.<br />
-            نتبع الأدلة.<br />
-            ونبني ما يفرضه الواقع.»
+            «الذكاء يتيح الفعل.<br />
+            السلطة تحكم ما يجوز فعله.<br />
+            والتحقق يثبت ما حدث بالفعل.»
           </blockquote>
           <div class="social-flex">
             <a href="https://linkedin.com/company/ouamarkom" class="social-circle" title="لينكد إن - LinkedIn" target="_blank" rel="noopener noreferrer">
@@ -432,36 +386,36 @@
         </div>
 
         <div class="footer-card">
-          <h3>استكشف البحث</h3>
+          <h3>البحث</h3>
           <ul class="footer-links-list">
-            <li><a href="/framework">إطار CE-AI™</a></li>
             <li><a href="/research">مركز الأبحاث</a></li>
+            <li><a href="/framework">إطار CE-AI™</a></li>
+            <li><a href="/evolution">رحلة التطور</a></li>
             <li><a href="/canonical-reference">المرجع المعرفي</a></li>
-            <li><a href="/evolution">أرشيف التطور</a></li>
             <li><a href="/glossary">قاموس المصطلحات</a></li>
             <li><a href="/whitepaper">الورقة البيضاء</a></li>
-          </ul>
+</ul>
         </div>
 
         <div class="footer-card">
-          <h3>أوامركم</h3>
+          <h3>المؤسسة</h3>
           <ul class="footer-links-list">
             <li><a href="/about">عن أوامركم</a></li>
             <li><a href="/vision">الرؤية</a></li>
             <li><a href="/founder">المؤسس</a></li>
             <li><a href="/blog">المدونة</a></li>
             <li><a href="/intellectual-property">الملكية الفكرية</a></li>
-            <li><a href="mailto:contact@ouamarkom.com">تواصل معنا</a></li>
-          </ul>
+            <li><a href="mailto:contact@ouamarkom.com">تواصل</a></li>
+</ul>
         </div>
-
       </div>
+
       <div class="footer-bottom container" dir="rtl">
         <p>© 2026 أوامركم. جميع الحقوق محفوظة.</p>
         <div class="footer-legal-links">
           <a href="/intellectual-property">الملكية الفكرية</a>
           <span class="footer-legal-separator">·</span>
-          <a href="mailto:contact@ouamarkom.com">تواصل معنا</a>
+          <a href="mailto:contact@ouamarkom.com">تواصل</a>
         </div>
       </div>
     </footer>
